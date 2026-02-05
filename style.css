@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Delius&family=Luxurious+Roman&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Delius&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Luxurious+Roman&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Borel&family=Delius&family=Delius+Swash+Caps&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Luxurious+Roman&display=swap');
-/* RESET BÁSICO */
+
 * {
   box-sizing: border-box;
 }
@@ -12,7 +12,6 @@ body {
   background-size: 25px 25px;
 }
 
-/* ================= HEADER ================= */
 
 header {
   display: flex;
